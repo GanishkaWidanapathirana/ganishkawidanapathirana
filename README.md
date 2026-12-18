@@ -1,35 +1,65 @@
-### Ganishka Widanapathirana
+<div align="left">
 
-Software engineer based in Sri Lanka, working mostly with **.NET Core**, **ASP.NET**, and **React (TypeScript)**. I build enterprise web applications, Outlook add-ins, and cloud/API integrations across the full delivery cycle.
+# Ganishka Widanapathirana
 
-**Portfolio:** [ganishkawidanapathirana.github.io](https://ganishkawidanapathirana.github.io)  
-**Email:** gnishkawidanapathirana@gmail.com  
-<!-- **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com/in/your-handle) -->
+**Software Engineer · Sri Lanka**  
+Building enterprise web apps, cross-platform mobile apps, Outlook add-ins, and cloud integrations with **.NET Core**, **React (TypeScript)**, and **Flutter**.
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-ganishkawidanapathirana.github.io-0f766e?style=flat-square)](https://ganishkawidanapathirana.github.io)
+[![Email](https://img.shields.io/badge/Email-gnishkawidanapathirana%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:gnishkawidanapathirana@gmail.com)
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle) -->
 
-#### Experience
-
-- **Software Engineer** at Davton (Pvt) Ltd *(Jul 2024 – Present)* — Full-stack development on client-facing ASP.NET and React TypeScript applications, SDLC planning, test reviews, and deployments via Azure DevOps.
-- **Associate Software Engineer** at Davton (Pvt) Ltd *(Jul 2023 – Jul 2024)* — Built .NET Core admin tooling integrated with AWS KMS, SSM Parameter Store, and IAM Identity Center, backed by unit and integration tests.
-- **Intern Software Engineer** at Davton (Pvt) Ltd *(Jan 2023 – Jul 2023)* — Developed Outlook add-ins using Office.js, Microsoft Graph API, React, and .NET Core.
-
-#### Selected Work
-
-| Project | Focus | Stack |
-| --- | --- | --- |
-| **Invoice Management System** | Automated invoice retrieval, AI-assisted extraction, Azure Functions comparison, and QuickBooks Desktop API sync | `ASP.NET` `React TS` `Azure Functions` `Power Automate` |
-| **CRM Outlook Add-in** | Custom Outlook add-in with BBID login, OAuth 2.0 CRM integration, and React UI migration | `.NET Core` `React` `OAuth 2.0` `DevExpress` |
-| **Emotion Regulation System** | Final-year research at University of Moratuwa (Grade A) — video-based facial emotion recognition pipeline | `Python` `YOLOv5` `Random Forest` `SVM` `XGBoost` |
-
-#### Stack
-
-- **Languages:** `C#` `TypeScript` `JavaScript` `Java` `Python` `HTML` `CSS`
-- **Frameworks:** `.NET Core` `ASP.NET` `React` `Spring Boot`
-- **Cloud & DevOps:** `AWS` `Azure Functions` `Azure DevOps` `Power Automate`
-- **Integrations:** `Microsoft Graph API` `Office.js` `QuickBooks Desktop API` `OAuth 2.0`
-- **Databases:** `MySQL` `MongoDB`
+</div>
 
 ---
 
-BSc (Hons) in Information Technology & Management, University of Moratuwa (2020–2024).
+### What I Work With
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Full-Stack Web</strong><br/>
+      End-to-end enterprise apps using ASP.NET, .NET Core, and React TypeScript across the full SDLC.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Mobile (Flutter)</strong><br/>
+      Cross-platform mobile apps built with Flutter &amp; Dart, focused on responsive UI, state management, and REST APIs.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Cloud &amp; Integrations</strong><br/>
+      AWS services, Azure Functions &amp; DevOps, Outlook add-ins (Office.js, Graph API), and OAuth 2.0 / ERP APIs.
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Creact%2Cts%2Cflutter%2Cdart%2Cjs%2Cjava%2Cspring%2Cpy%2Caws%2Cazure%2Cmysql%2Cmongodb%2Cgit%2Cvisualstudio%2Cvscode%2Cidea&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Creact%2Cts%2Cflutter%2Cdart%2Cjs%2Cjava%2Cspring%2Cpy%2Caws%2Cazure%2Cmysql%2Cmongodb%2Cgit%2Cvisualstudio%2Cvscode%2Cidea&perline=9&theme=light" />
+  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,flutter,dart,js,java,spring,py,aws,azure,mysql,mongodb,git,visualstudio,vscode,idea&perline=9&theme=dark" />
+</picture>
+
+<br/><br/>
+
+| Area | Technologies |
+| :--- | :--- |
+| **Core & Mobile** | `C#` `.NET / .NET Core` `ASP.NET` `React` `TypeScript` `Flutter` `Dart` `JavaScript` `Java` `Spring Boot` `Python` |
+| **Cloud & DevOps** | `AWS (KMS, SSM Parameter Store, IAM Identity Center)` `Azure Functions` `Azure DevOps` `Power Automate` |
+| **Integrations & APIs** | `Microsoft Graph API` `Office.js` `QuickBooks Desktop API` `OAuth 2.0` `REST APIs` `DevExpress` |
+| **Data & ML** | `MySQL` `MongoDB` `YOLOv5` `XGBoost` `Random Forest` `SVM` |
+
+---
+
+### Background
+
+- **Software Engineer — Davton (Pvt) Ltd** *(2023 – Present)*  
+  Progressed from Intern to Associate and Software Engineer, delivering client-facing ASP.NET and React TypeScript web apps, Outlook add-ins (Office.js, Microsoft Graph API), and cloud integrations on AWS and Azure.
+
+- **Mobile Development — Flutter**  
+  Hands-on experience building cross-platform mobile applications with Flutter and Dart, including responsive UI design, state management, and REST API integration.
+
+- **BSc (Hons) in Information Technology & Management — University of Moratuwa** *(2020 – 2024)*  
+  GPA 3.0 · Final-Year Research Grade: A.
